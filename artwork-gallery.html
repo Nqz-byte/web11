@@ -1,0 +1,968 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Artwork Gallery | Artora</title>
+    <meta name="description" content="Explore the digital artwork collection of Artora, featuring illustrations, character designs, concept art, and creative environments.">
+    <meta name="theme-color" content="#0b0a12">
+
+    <!-- === Favicon === -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+    <!-- === Google Fonts === -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- === Bootstrap === -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- === Bootstrap Icons === -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- === Main Stylesheet === -->
+    <link rel="stylesheet" href="css/artwork-gallery.css">
+</head>
+
+<body class="gallery-page">
+
+    <!-- === Background Decorations === -->
+    <div class="page-decoration decoration-one" aria-hidden="true"></div>
+    <div class="page-decoration decoration-two" aria-hidden="true"></div>
+    <div class="page-stars" aria-hidden="true">
+        <span class="star star-one">✦</span>
+        <span class="star star-two">✧</span>
+        <span class="star star-three">✦</span>
+        <span class="star star-four">✧</span>
+        <span class="star star-five">✦</span>
+    </div>
+
+
+    <!-- === Header / Navigation === -->
+    <header class="site-header" id="siteHeader">
+        <nav class="navbar navbar-expand-lg" id="mainNavigation">
+            <div class="container">
+
+                <!-- Brand -->
+                <a class="navbar-brand brand-logo" href="index.html" aria-label="Artora Homepage">
+                    <img class="image-logo" src="/images/Desain tanpa judul (1).png" alt="">
+                    <span>Artora</span>
+                </a>
+
+                <!-- Mobile Toggle -->
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarContent"
+                    aria-controls="navbarContent"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation Content -->
+                <div class="collapse navbar-collapse" id="navbarContent">
+
+                    <ul class="navbar-nav mx-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#home" data-nav-link>
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="artwork-gallery#works" data-nav-link aria-current="page">
+                                Works
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="characters.html#characters" data-nav-link>
+                                Characters
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html#about" data-nav-link>
+                                About
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html#contact" data-nav-link>
+                                Contact
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <!-- Navigation Actions -->
+                    <div class="nav-actions">
+
+                        <button
+                            class="nav-search-btn"
+                            type="button"
+                            aria-label="Focus artwork search"
+                            data-search-trigger>
+                            <i class="bi bi-search"></i>
+                        </button>
+
+                        <button
+                            class="reel-link"
+                            type="button"
+                            data-bs-toggle="modal"
+                            data-bs-target="#reelModal"
+                            aria-label="Watch artist showreel">
+                            Watch Reel
+                            <i class="bi bi-play-fill"></i>
+                        </button>
+
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- === Main Content === -->
+    <main>
+
+        <!-- === Gallery Hero === -->
+        <section class="gallery-hero" id="home">
+
+            <div class="container">
+                <div class="gallery-hero-content">
+
+                    <!-- Hero Text -->
+                    <div class="hero-copy" data-reveal>
+
+                        <div class="eyebrow">
+                            <span class="eyebrow-icon">✦</span>
+                            <span>My Creative Works</span>
+                        </div>
+
+                        <h1 class="hero-title">
+                            Artwork <span>Gallery</span>
+                        </h1>
+
+                        <p class="hero-description">
+                            A collection of my digital art, where imagination
+                            meets boundless creativity.
+                        </p>
+
+                    </div>
+
+                    <!-- Hero Artwork -->
+                    <div class="hero-character is-visible" data-reveal>
+                        <img
+                            src="/images/Desain tanpa judul (30).png"
+                            alt="Featured digital character artwork"
+                            class="hero-character-image"
+                            loading="eager">
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- === Artwork Gallery Section === -->
+        <section class="artwork-section" id="works">
+
+            <div class="container">
+
+                <!-- Gallery Toolbar -->
+                <div class="gallery-toolbar" data-reveal>
+
+                    <!-- Category Filters -->
+                    <div class="gallery-filters" role="group" aria-label="Filter artwork by category">
+
+                        <button
+                            class="filter-btn active"
+                            type="button"
+                            data-filter="all"
+                            aria-pressed="true">
+                            <i class="bi bi-stars"></i>
+                            <span>All</span>
+                        </button>
+
+                        <button
+                            class="filter-btn"
+                            type="button"
+                            data-filter="illustration"
+                            aria-pressed="false">
+                            <i class="bi bi-brush"></i>
+                            <span>Illustration</span>
+                        </button>
+
+                        <button
+                            class="filter-btn"
+                            type="button"
+                            data-filter="character-design"
+                            aria-pressed="false">
+                            <i class="bi bi-person-fill"></i>
+                            <span>Character Design</span>
+                        </button>
+
+                        <button
+                            class="filter-btn"
+                            type="button"
+                            data-filter="concept-art"
+                            aria-pressed="false">
+                            <i class="bi bi-box"></i>
+                            <span>Concept Art</span>
+                        </button>
+
+                        <button
+                            class="filter-btn"
+                            type="button"
+                            data-filter="environment"
+                            aria-pressed="false">
+                            <i class="bi bi-image"></i>
+                            <span>Environment</span>
+                        </button>
+
+                        <button
+                            class="filter-btn"
+                            type="button"
+                            data-filter="others"
+                            aria-pressed="false">
+                            <i class="bi bi-grid"></i>
+                            <span>Others</span>
+                        </button>
+
+                    </div>
+
+
+                    <!-- Search and Sorting -->
+                    <div class="gallery-controls">
+
+                        <div class="gallery-search" data-search-container>
+                            <i class="bi bi-search"></i>
+
+                            <input
+                                type="search"
+                                id="artworkSearch"
+                                class="gallery-search-input"
+                                placeholder="Search artwork..."
+                                aria-label="Search artwork"
+                                autocomplete="off">
+                        </div>
+
+                        <div class="gallery-sort">
+                            <i class="bi bi-sliders"></i>
+
+                            <label class="visually-hidden" for="artworkSort">
+                                Sort artwork
+                            </label>
+
+                            <select id="artworkSort" class="gallery-sort-select">
+                                <option value="newest">Newest First</option>
+                                <option value="oldest">Oldest First</option>
+                                <option value="az">Name: A - Z</option>
+                                <option value="za">Name: Z - A</option>
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Artwork Results Information -->
+                <div class="gallery-result-info" aria-live="polite">
+                    <p>
+                        Showing
+                        <span id="artworkVisibleCount">6</span>
+                        of
+                        <span id="artworkTotalCount">9</span>
+                        artworks
+                    </p>
+                </div>
+
+
+                <!-- Artwork Grid -->
+                <div class="artwork-grid" id="artworkGrid">
+
+                    <!-- Artwork 01 -->
+                    <article
+                        class="artwork-card"
+                        data-artwork
+                        data-category="illustration"
+                        data-title="Crimson Bloom"
+                        data-date="2026-11-20"
+                        data-reveal>
+
+                        <button
+                            class="artwork-link"
+                            type="button"
+                            data-artwork-detail
+                            aria-label="View Crimson Bloom artwork details">
+
+                            <div class="artwork-image-wrapper">
+                                <img
+                                    src="/images/Desain tanpa judul (36).png"
+                                    alt="Crimson Bloom digital illustration"
+                                    class="artwork-image"
+                                    loading="lazy">
+
+                                <span class="artwork-category">
+                                    Illustration
+                                </span>
+
+                                <span class="artwork-overlay">
+                                    <span class="artwork-view-icon">
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </span>
+                                </span>
+                            </div>
+
+                            <div class="artwork-info">
+                                <h3>Crimson Bloom</h3>
+                                <span class="artwork-arrow">
+                                    <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+
+                        </button>
+                    </article>
+
+
+                    <!-- Artwork 02 -->
+                    <article
+                        class="artwork-card"
+                        data-artwork
+                        data-category="character-design"
+                        data-title="Cyber Dream"
+                        data-date="2026-11-15"
+                        data-reveal>
+
+                        <button
+                            class="artwork-link"
+                            type="button"
+                            data-artwork-detail
+                            aria-label="View Cyber Dream artwork details">
+
+                            <div class="artwork-image-wrapper">
+                                <img
+                                    src="/images/Desain tanpa judul (37).png"
+                                    alt="Cyber Dream futuristic character design"
+                                    class="artwork-image"
+                                    loading="lazy">
+
+                                <span class="artwork-category">
+                                    Character Design
+                                </span>
+
+                                <span class="artwork-overlay">
+                                    <span class="artwork-view-icon">
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </span>
+                                </span>
+                            </div>
+
+                            <div class="artwork-info">
+                                <h3>Cyber Dream</h3>
+                                <span class="artwork-arrow">
+                                    <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+
+                        </button>
+                    </article>
+
+
+                    <!-- Artwork 03 -->
+                    <article
+                        class="artwork-card"
+                        data-artwork
+                        data-category="environment"
+                        data-title="Floating Kingdom"
+                        data-date="2026-11-10"
+                        data-reveal>
+
+                        <button
+                            class="artwork-link"
+                            type="button"
+                            data-artwork-detail
+                            aria-label="View Floating Kingdom artwork details">
+
+                            <div class="artwork-image-wrapper">
+                                <img
+                                    src="/images/Desain tanpa judul (38).png"
+                                    alt="Floating Kingdom fantasy environment artwork"
+                                    class="artwork-image"
+                                    loading="lazy">
+
+                                <span class="artwork-category">
+                                    Environment
+                                </span>
+
+                                <span class="artwork-overlay">
+                                    <span class="artwork-view-icon">
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </span>
+                                </span>
+                            </div>
+
+                            <div class="artwork-info">
+                                <h3>Floating Kingdom</h3>
+                                <span class="artwork-arrow">
+                                    <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+
+                        </button>
+                    </article>
+
+
+                    <!-- Artwork 04 -->
+                    <article
+                        class="artwork-card"
+                        data-artwork
+                        data-category="concept-art"
+                        data-title="Sakura Realm"
+                        data-date="2026-10-28"
+                        data-reveal>
+
+                        <button
+                            class="artwork-link"
+                            type="button"
+                            data-artwork-detail
+                            aria-label="View Sakura Realm artwork details">
+
+                            <div class="artwork-image-wrapper">
+                                <img
+                                    src="/images/Desain tanpa judul (39).png"
+                                    alt="Sakura Realm Japanese-inspired concept art"
+                                    class="artwork-image"
+                                    loading="lazy">
+
+                                <span class="artwork-category">
+                                    Concept Art
+                                </span>
+
+                                <span class="artwork-overlay">
+                                    <span class="artwork-view-icon">
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </span>
+                                </span>
+                            </div>
+
+                            <div class="artwork-info">
+                                <h3>Sakura Realm</h3>
+                                <span class="artwork-arrow">
+                                    <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+
+                        </button>
+                    </article>
+
+
+                    <!-- Artwork 05 -->
+                    <article
+                        class="artwork-card"
+                        data-artwork
+                        data-category="others"
+                        data-title="Neko's Adventure"
+                        data-date="2026-10-18"
+                        data-reveal>
+
+                        <button
+                            class="artwork-link"
+                            type="button"
+                            data-artwork-detail
+                            aria-label="View Neko's Adventure artwork details">
+
+                            <div class="artwork-image-wrapper">
+                                <img
+                                    src="/images/Desain tanpa judul (40).png"
+                                    alt="Neko's Adventure cute cat illustration"
+                                    class="artwork-image"
+                                    loading="lazy">
+
+                                <span class="artwork-category">
+                                    Others
+                                </span>
+
+                                <span class="artwork-overlay">
+                                    <span class="artwork-view-icon">
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </span>
+                                </span>
+                            </div>
+
+                            <div class="artwork-info">
+                                <h3>Neko's Adventure</h3>
+                                <span class="artwork-arrow">
+                                    <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+
+                        </button>
+                    </article>
+
+
+                    <!-- Artwork 06 -->
+                    <article
+                        class="artwork-card"
+                        data-artwork
+                        data-category="character-design"
+                        data-title="Shadow Phoenix"
+                        data-date="2026-10-05"
+                        data-reveal>
+
+                        <button
+                            class="artwork-link"
+                            type="button"
+                            data-artwork-detail
+                            aria-label="View Shadow Phoenix artwork details">
+
+                            <div class="artwork-image-wrapper">
+                                <img
+                                    src="/images/Desain tanpa judul (41).png"
+                                    alt="Shadow Phoenix fantasy character design"
+                                    class="artwork-image"
+                                    loading="lazy">
+
+                                <span class="artwork-category">
+                                    Character Design
+                                </span>
+
+                                <span class="artwork-overlay">
+                                    <span class="artwork-view-icon">
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </span>
+                                </span>
+                            </div>
+
+                            <div class="artwork-info">
+                                <h3>Shadow Phoenix</h3>
+                                <span class="artwork-arrow">
+                                    <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+
+                        </button>
+                    </article>
+
+
+                    <!-- Artwork 07 -->
+                    <article
+                        class="artwork-card"
+                        data-artwork
+                        data-category="illustration"
+                        data-title="Moonlight Serenade"
+                        data-date="2026-09-22"
+                        data-reveal
+                        hidden>
+
+                        <button
+                            class="artwork-link"
+                            type="button"
+                            data-artwork-detail
+                            aria-label="View Moonlight Serenade artwork details">
+
+                            <div class="artwork-image-wrapper">
+                                <img
+                                    src="assets/images/gallery/moonlight-serenade.jpg"
+                                    alt="Moonlight Serenade digital illustration"
+                                    class="artwork-image"
+                                    loading="lazy">
+
+                                <span class="artwork-category">
+                                    Illustration
+                                </span>
+
+                                <span class="artwork-overlay">
+                                    <span class="artwork-view-icon">
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </span>
+                                </span>
+                            </div>
+
+                            <div class="artwork-info">
+                                <h3>Moonlight Serenade</h3>
+                                <span class="artwork-arrow">
+                                    <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+
+                        </button>
+                    </article>
+
+
+                    <!-- Artwork 08 -->
+                    <article
+                        class="artwork-card"
+                        data-artwork
+                        data-category="environment"
+                        data-title="Celestial Garden"
+                        data-date="2026-09-10"
+                        data-reveal
+                        hidden>
+
+                        <button
+                            class="artwork-link"
+                            type="button"
+                            data-artwork-detail
+                            aria-label="View Celestial Garden artwork details">
+
+                            <div class="artwork-image-wrapper">
+                                <img
+                                    src="assets/images/gallery/celestial-garden.jpg"
+                                    alt="Celestial Garden fantasy environment"
+                                    class="artwork-image"
+                                    loading="lazy">
+
+                                <span class="artwork-category">
+                                    Environment
+                                </span>
+
+                                <span class="artwork-overlay">
+                                    <span class="artwork-view-icon">
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </span>
+                                </span>
+                            </div>
+
+                            <div class="artwork-info">
+                                <h3>Celestial Garden</h3>
+                                <span class="artwork-arrow">
+                                    <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+
+                        </button>
+                    </article>
+
+
+                    <!-- Artwork 09 -->
+                    <article
+                        class="artwork-card"
+                        data-artwork
+                        data-category="concept-art"
+                        data-title="Dreamscape"
+                        data-date="2026-08-25"
+                        data-reveal
+                        hidden>
+
+                        <button
+                            class="artwork-link"
+                            type="button"
+                            data-artwork-detail
+                            aria-label="View Dreamscape artwork details">
+
+                            <div class="artwork-image-wrapper">
+                                <img
+                                    src="assets/images/gallery/dreamscape.jpg"
+                                    alt="Dreamscape imaginative concept artwork"
+                                    class="artwork-image"
+                                    loading="lazy">
+
+                                <span class="artwork-category">
+                                    Concept Art
+                                </span>
+
+                                <span class="artwork-overlay">
+                                    <span class="artwork-view-icon">
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </span>
+                                </span>
+                            </div>
+
+                            <div class="artwork-info">
+                                <h3>Dreamscape</h3>
+                                <span class="artwork-arrow">
+                                    <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+
+                        </button>
+                    </article>
+
+                </div>
+
+
+                <!-- Empty Search State -->
+                <div class="gallery-empty-state" id="galleryEmptyState" hidden>
+                    <div class="empty-state-icon">
+                        <i class="bi bi-image"></i>
+                    </div>
+
+                    <h3>No artwork found</h3>
+
+                    <p>
+                        We couldn't find any artwork matching your search.
+                        Try another keyword or category.
+                    </p>
+
+                    <button type="button" class="reset-filter-btn" data-reset-gallery>
+                        Reset Filters
+                    </button>
+                </div>
+
+
+                <!-- === Gallery Footer Controls === -->
+                <div class="gallery-footer" data-reveal>
+
+                    <button
+                        type="button"
+                        class="load-more-btn"
+                        id="loadMoreWorks"
+                        data-load-more>
+
+                        <i class="bi bi-arrow-clockwise"></i>
+                        <span>Load More Works</span>
+
+                    </button>
+
+
+                    <!-- Pagination -->
+                    <nav class="gallery-pagination" aria-label="Artwork gallery pagination">
+
+                        <button
+                            type="button"
+                            class="pagination-btn pagination-prev"
+                            data-page-prev
+                            aria-label="Previous page"
+                            disabled>
+                            <i class="bi bi-arrow-left"></i>
+                        </button>
+
+                        <button
+                            type="button"
+                            class="pagination-btn active"
+                            data-page="1"
+                            aria-label="Page 1"
+                            aria-current="page">
+                            1
+                        </button>
+
+                        <button
+                            type="button"
+                            class="pagination-btn"
+                            data-page="2"
+                            aria-label="Page 2">
+                            2
+                        </button>
+
+                        <button
+                            type="button"
+                            class="pagination-btn"
+                            data-page="3"
+                            aria-label="Page 3">
+                            3
+                        </button>
+
+                        <button
+                            type="button"
+                            class="pagination-btn pagination-next"
+                            data-page-next
+                            aria-label="Next page">
+                            <i class="bi bi-arrow-right"></i>
+                        </button>
+
+                    </nav>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- === Footer === -->
+    <footer class="site-footer" id="contact">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <a href="index.html" class="footer-brand">
+                    <img class="image-logo" src="/images/Desain tanpa judul (24).png" alt="">
+                    <span>Artora</span>
+                </a>
+
+                <p class="footer-description">
+                    Creating worlds through imagination and digital art.
+                </p>
+
+                <div class="footer-socials">
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Behance">
+                        <i class="bi bi-behance"></i>
+                    </a>
+
+                    <a href="#" aria-label="Pinterest">
+                        <i class="bi bi-pinterest"></i>
+                    </a>
+
+                    <a href="#" aria-label="ArtStation">
+                        <i class="bi bi-palette"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    © <span id="currentYear">2026</span> Artora.
+                    All rights reserved.
+                </p>
+
+                <p>
+                    Made with <span class="footer-heart">♥</span> and imagination.
+                </p>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- === Artwork Detail Modal === -->
+    <div
+        class="modal fade artwork-modal"
+        id="artworkModal"
+        tabindex="-1"
+        aria-labelledby="artworkModalTitle"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content">
+
+                <button
+                    type="button"
+                    class="modal-close-btn"
+                    data-bs-dismiss="modal"
+                    aria-label="Close artwork details">
+                    <i class="bi bi-x-lg"></i>
+                </button>
+
+                <div class="row g-0">
+
+                    <div class="col-lg-7">
+                        <div class="artwork-modal-image-wrapper">
+                            <img
+                                src=""
+                                alt=""
+                                id="artworkModalImage"
+                                class="artwork-modal-image">
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5">
+                        <div class="artwork-modal-content">
+
+                            <span class="modal-artwork-category" id="artworkModalCategory">
+                                Illustration
+                            </span>
+
+                            <h2 id="artworkModalTitle">
+                                Artwork Title
+                            </h2>
+
+                            <p id="artworkModalDescription">
+                                Explore the creative story behind this artwork.
+                            </p>
+
+                            <div class="artwork-modal-meta">
+                                <span>Creation Date</span>
+                                <strong id="artworkModalDate">2026</strong>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- === Video Reel Modal === -->
+    <div
+        class="modal fade reel-modal"
+        id="reelModal"
+        tabindex="-1"
+        aria-labelledby="reelModalTitle"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content">
+
+                <div class="reel-modal-header">
+                    <h2 id="reelModalTitle">Artist Showreel</h2>
+
+                    <button
+                        type="button"
+                        class="modal-close-btn"
+                        data-bs-dismiss="modal"
+                        aria-label="Close video">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                </div>
+
+                <div class="reel-video-wrapper">
+
+                    <video
+                        id="reelPlayer"
+                        class="reel-player"
+                        controls
+                        playsinline
+                        preload="metadata">
+
+                        <source src="assets/video/artist-reel.mp4" type="video/mp4">
+
+                        Your browser does not support HTML video.
+
+                    </video>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- === Back To Top === -->
+    <button
+        type="button"
+        id="backToTop"
+        class="back-to-top"
+        aria-label="Back to top">
+
+        <i class="bi bi-arrow-up"></i>
+
+    </button>
+
+
+    <!-- === Bootstrap JavaScript === -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- === Main JavaScript === -->
+    <script src="js/artwork-gallery.js"></script>
+
+</body>
+</html>

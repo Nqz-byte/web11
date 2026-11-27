@@ -1,0 +1,704 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Artora — Digital art portfolio featuring illustrations, character designs, and creative artworks.">
+    <meta name="keywords" content="Digital Art, Illustration, Character Design, Artist Portfolio">
+    <meta name="author" content="Artora">
+
+    <meta name="theme-color" content="#f8f7f2">
+
+    <title>Artora | Digital Art Portfolio</title>
+
+    <!-- === Google Fonts === -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+
+    <!-- === Bootstrap CSS === -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- === Bootstrap Icons === -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- === Custom CSS === -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- === Header === -->
+    <header class="site-header" id="site-header">
+
+        <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+
+            <div class="container-fluid page-container">
+
+                <!-- Brand -->
+                <a class="navbar-brand brand-lockup" href="#home" aria-label="Artora Home">
+
+                    <img class="image-logo" src="/images/Desain tanpa judul (1).png" alt="logo">
+
+                    <span class="brand-name">Artora</span>
+
+                </a>
+
+                <!-- Mobile Toggle -->
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavigation"
+                    aria-controls="mainNavigation"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <!-- Navigation Menu -->
+                <div class="collapse navbar-collapse" id="mainNavigation">
+
+                    <ul class="navbar-nav mx-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html#home" data-nav-link>
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="artwork-gallery.html#works" data-nav-link>
+                                Gallery
+                                <i class="bi bi-chevron-down" aria-hidden="true"></i>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#characters" data-nav-link>
+                                Characters
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about" data-nav-link>
+                                About
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact" data-nav-link>
+                                Contact
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <!-- Header CTA -->
+                    <a href="#contact" class="header-contact">
+                        Let's Talk
+                        <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- === Hero Section === -->
+        <section class="hero-section" id="home">
+
+            <div class="hero-decoration hero-decoration-one" aria-hidden="true">
+                ✦
+            </div>
+
+            <div class="hero-decoration hero-decoration-two" aria-hidden="true">
+                ✧
+            </div>
+
+            <div class="container-fluid page-container">
+
+                <div class="row align-items-center hero-row">
+
+                    <!-- Hero Content -->
+                    <div class="col-lg-5 hero-copy" data-reveal>
+
+                        <p class="eyebrow">
+                            <span>Digital Art Portfolio</span>
+                        </p>
+
+                        <h1 class="hero-title">
+                            Artora
+                            <span>Illustration</span>
+                        </h1>
+
+                        <p class="hero-script">
+                            Dream
+                            <span>•</span>
+                            Create
+                            <span>•</span>
+                            Inspire
+                        </p>
+
+                        <p class="hero-description">
+                            Welcome to my digital art portfolio.
+                            Explore a collection of illustrations and
+                            character designs crafted with passion.
+                        </p>
+
+                        <!-- Hero Actions -->
+                        <div class="hero-actions">
+
+                            <a href="#works" class="button-dark">
+                                Explore My Work
+
+                                <span class="button-icon">
+                                    <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                                </span>
+                            </a>
+
+                            <button
+                                type="button"
+                                class="reel-link"
+                                data-bs-toggle="modal"
+                                data-bs-target="#reelModal"
+                                aria-label="Watch artist showreel">
+
+                                <span class="play-icon">
+                                    <i class="bi bi-play-fill" aria-hidden="true"></i>
+                                </span>
+
+                                Watch Reel
+
+                            </button>
+
+                        </div>
+
+                        <!-- Hero Social Links -->
+                        <div class="hero-socials" aria-label="Social media links">
+
+                            <a href="#contact" aria-label="Instagram">
+                                <i class="bi bi-instagram" aria-hidden="true"></i>
+                            </a>
+
+                            <a href="#contact" aria-label="Behance">
+                                <i class="bi bi-behance" aria-hidden="true"></i>
+                            </a>
+
+                            <a href="#contact" aria-label="Pinterest">
+                                <i class="bi bi-pinterest" aria-hidden="true"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Hero Illustration -->
+                    <div class="col-lg-7 hero-art" data-reveal>
+
+                        <div class="hero-art-frame">
+
+                            <div class="hero-art-halo" aria-hidden="true"></div>
+
+                            <img
+                                src="/images/Desain tanpa judul (17).png"
+                                alt="Featured digital character illustration"
+                                class="hero-character"
+                                fetchpriority="high">
+
+                            <span class="hero-art-caption">
+                                A little world of imagination
+                            </span>
+
+                            <span class="hero-art-spark hero-spark-one" aria-hidden="true">
+                                ✦
+                            </span>
+
+                            <span class="hero-art-spark hero-spark-two" aria-hidden="true">
+                                ✧
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Scroll Indicator -->
+                <a href="#works" class="scroll-cue" aria-label="Scroll to explore">
+
+                    <span class="scroll-cue-icon">
+                        <i class="bi bi-mouse" aria-hidden="true"></i>
+                    </span>
+
+                    Scroll to explore
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- === Featured Works Section === -->
+        <section class="works-section section-space" id="works">
+
+            <div class="container-fluid page-container">
+
+                <!-- Section Heading -->
+                <div class="section-heading works-heading" data-reveal>
+
+                    <div>
+
+                        <p class="eyebrow">
+                            <span>My Portfolio</span>
+                        </p>
+
+                        <h2>
+                            Featured
+                            <span>Works</span>
+                        </h2>
+
+                        <p class="section-description">
+                            A glimpse of selected illustrations
+                            and character designs.
+                        </p>
+
+                    </div>
+
+                    <a href="gallery.html" class="text-link">
+
+                        View All Works
+
+                        <span>
+                            <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                        </span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- Artwork Masonry Gallery -->
+                <div class="artwork-masonry" id="characters">
+
+                    <!-- Artwork 01 -->
+                    <a
+                        href="artwork-detail.html?id=golden-bloom"
+                        class="artwork-card artwork-card-tall"
+                        data-artwork
+                        data-category="illustration"
+                        data-reveal>
+
+                        <img
+                            src="/images/Desain tanpa judul (21).png"
+                            alt="Dark-haired female character illustration"
+                            loading="lazy">
+
+                        <span class="artwork-overlay">
+
+                            <span>Character Illustration</span>
+
+                            <strong>Golden Bloom</strong>
+
+                            <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+
+                        </span>
+
+                    </a>
+
+
+                    <!-- Artwork 02 -->
+                    <a
+                        href="artwork-detail.html?id=winter-soul"
+                        class="artwork-card artwork-card-featured"
+                        data-artwork
+                        data-category="character"
+                        data-reveal>
+
+                        <img
+                            src="/images/Desain tanpa judul (28).png"
+                            alt="Silver-haired male character concept art"
+                            loading="lazy">
+
+                        <span class="artwork-overlay">
+
+                            <span>Character Design</span>
+
+                            <strong>Winter Soul</strong>
+
+                            <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+
+                        </span>
+
+                    </a>
+
+
+                    <!-- Artwork 03 -->
+                    <a
+                        href="artwork-detail.html?id=fleeting-spring"
+                        class="artwork-card artwork-card-wide"
+                        data-artwork
+                        data-category="illustration"
+                        data-reveal>
+
+                        <img
+                            src="/images/Desain tanpa judul (26).png"
+                            alt="Female character with floral accessories"
+                            loading="lazy">
+
+                        <span class="artwork-overlay">
+
+                            <span>Digital Illustration</span>
+
+                            <strong>Fleeting Spring</strong>
+
+                            <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+
+                        </span>
+
+                    </a>
+
+
+                    <!-- Artwork 04 -->
+                    <a
+                        href="artwork-detail.html?id=beyond-clouds"
+                        class="artwork-card artwork-card-landscape"
+                        data-artwork
+                        data-category="background"
+                        data-reveal>
+
+                        <img
+                            src="/images/Desain tanpa judul (27).png"
+                            alt="Fantasy castle landscape illustration"
+                            loading="lazy">
+
+                        <span class="artwork-overlay">
+
+                            <span>Environment Art</span>
+
+                            <strong>Beyond the Clouds</strong>
+
+                            <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- === About Artist Section === -->
+        <section class="about-section section-space" id="about">
+
+            <!-- gambar bunga sebelah kiri -->
+            <div class="about-floral-decor" aria-hidden="true">
+                <img
+                    src="/images/Desain tanpa judul (29).png"
+                    alt=""
+                    loading="lazy">
+            </div>
+
+            <div class="container-fluid page-container">
+
+                <div class="row align-items-center g-5">
+
+                    <!-- About Illustration -->
+                    <div class="col-lg-4 about-visual" data-reveal>
+
+                        <div class="about-image-frame">
+
+                            <img
+                                src="/images/Desain tanpa judul (22).png"
+                                alt="Artist illustration and character sketch"
+                                loading="lazy">
+
+                            <span class="about-image-note">
+                                About Me
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- About Content -->
+                    <div class="col-lg-4 about-copy" data-reveal>
+
+                        <p class="eyebrow">
+                            <span>A Little Introduction</span>
+                        </p>
+
+                        <h2>
+                            About the
+                            <span>Artist</span>
+                        </h2>
+
+                        <p>
+                            I'm a digital artist who loves bringing
+                            stories to life through art. With a passion
+                            for character design and illustration,
+                            I strive to create visuals that inspire
+                            and touch the heart.
+                        </p>
+
+                        <a href="about.html" class="button-dark button-small">
+
+                            Know More
+
+                            <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- Artist Statistics -->
+                    <div class="col-lg-4 about-stats" data-reveal>
+
+                        <div class="stat-item">
+
+                            <strong>
+                                <span data-count="3">03</span>+
+                            </strong>
+
+                            <span>
+                                Years of<br>Experience
+                            </span>
+
+                        </div>
+
+
+                        <div class="stat-item">
+
+                            <strong>
+                                <span data-count="50">50</span>+
+                            </strong>
+
+                            <span>
+                                Artworks<br>Completed
+                            </span>
+
+                        </div>
+
+
+                        <div class="stat-item">
+
+                            <strong>
+                                <span data-count="100">100</span>%
+                            </strong>
+
+                            <span>
+                                Passion<br>in Art
+                            </span>
+
+                        </div>
+
+                        <p class="stats-note">
+                            Every artwork begins with a story.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- === Contact CTA Section === -->
+        <section class="contact-section" id="contact">
+
+            <div class="contact-art" aria-hidden="true">
+
+                <img
+                    src="/images/Desain tanpa judul (23).png"
+                    alt=""
+                    loading="lazy">
+
+            </div>
+
+            <div class="container-fluid page-container">
+
+                <div class="contact-content" data-reveal>
+
+                    <p class="eyebrow">
+                        Have an idea in mind?
+                    </p>
+
+                    <h2>
+                        Let's Create
+                        <br>
+                        Something
+                        <span>Amazing</span>
+                        Together
+                    </h2>
+
+                    <p>
+                        Have a project in mind?
+                        Feel free to reach out!
+                    </p>
+
+                    <a href="mailto:hello@artora.com" class="button-gold">
+
+                        Contact Me
+
+                        <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- === Footer === -->
+    <footer class="site-footer">
+
+        <div class="container-fluid page-container">
+
+            <div class="footer-content">
+
+                <!-- Footer Brand -->
+                <a href="#home" class="navbar-brand brand-lockup footer-brand">
+
+                    <img class="image-logo" src="/images/Desain tanpa judul (24).png" alt="">
+
+                    <span class="brand-name">Artora</span>
+
+                    <small>
+                        Illustration · Character Design · Digital Art
+                    </small>
+
+                </a>
+
+
+                <!-- Footer Social Links -->
+                <div class="footer-socials" aria-label="Social media links">
+
+                    <a href="#contact" aria-label="Instagram">
+                        <i class="bi bi-instagram" aria-hidden="true"></i>
+                    </a>
+
+                    <a href="#contact" aria-label="Behance">
+                        <i class="bi bi-behance" aria-hidden="true"></i>
+                    </a>
+
+                    <a href="#contact" aria-label="YouTube">
+                        <i class="bi bi-youtube" aria-hidden="true"></i>
+                    </a>
+
+                    <a href="#contact" aria-label="Pinterest">
+                        <i class="bi bi-pinterest" aria-hidden="true"></i>
+                    </a>
+
+                </div>
+
+
+                <!-- Copyright -->
+                <p class="copyright">
+                    © <span id="currentYear">2025</span>
+                    Artora. All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- === Reel Modal === -->
+    <div
+        class="modal fade reel-modal"
+        id="reelModal"
+        tabindex="-1"
+        aria-labelledby="reelModalLabel"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title" id="reelModalLabel">
+                        Artora Showreel
+                    </h5>
+
+                    <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <video
+                        class="reel-player"
+                        id="reelPlayer"
+                        controls
+                        playsinline
+                        preload="metadata">
+
+                        <source
+                            src="assets/video/artist-reel.mp4"
+                            type="video/mp4">
+
+                        Your browser does not support HTML video.
+
+                    </video>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- === Back To Top === -->
+    <a
+        href="#home"
+        class="back-to-top"
+        id="backToTop"
+        aria-label="Back to top">
+
+        <i class="bi bi-arrow-up" aria-hidden="true"></i>
+
+    </a>
+
+
+    <!-- === Bootstrap JavaScript === -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- === Custom JavaScript === -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
